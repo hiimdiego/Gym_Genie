@@ -106,7 +106,32 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-**5. Launch GymGenie**
+**5. Download and Set Up the Exercise Dataset**
+
+The exercise dataset is not included in the repository and must be downloaded separately before running GymGenie.
+
+1. Create a folder named `data` inside the GymGenie project folder.
+
+```bash
+mkdir data
+```
+
+2. Visit the [RepDB Exercise Dataset repository](https://github.com/RepDB/exercise-dataset).
+3. Select [**Download the free ZIP**](https://cdn.repdb.co/repdb-assets/site/repdb-free.zip).
+4. Extract the downloaded ZIP file and open the `repdb-free` folder.
+5. Locate the `free.en.json` file and copy it into the `data` folder created in Step 1.
+
+Your project directory should now contain the following:
+
+```text
+GymGenie/
+├── data/
+│   └── free.en.json
+```
+
+**Important:** The dataset must be located at `data/free.en.json` for the application to function correctly.
+
+**6. Launch GymGenie**
 
 ```bash
 python -m streamlit run app.py
