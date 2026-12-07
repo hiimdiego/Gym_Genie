@@ -1110,10 +1110,6 @@ with st.sidebar:
 
     st.divider()
 
-    st.caption(
-        "CS 410 · Text Information Systems"
-    )
-
 
 # ---------------------------------
 # HEADER
@@ -1744,7 +1740,7 @@ st.divider()
 st.markdown(
     """
     <div class="footer-text">
-        GymGenie · CS 410: Text Information Systems ·
+        GymGenie ·
         <a href="https://repdb.co" target="_blank">
             Exercise data: RepDB
         </a>
