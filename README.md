@@ -1,3 +1,6 @@
+## GymGenie Demo Video
+[Watch the GymGenie Demo Video](https://mediaspace.illinois.edu/media/t/1_3qww61t8)
+
 # GymGenie
 
 **A personalized, equipment-aware workout recommendation system powered by Information Retrieval and Text Mining.**
